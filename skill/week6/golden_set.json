@@ -1,0 +1,213 @@
+
+[
+  {
+    "id": "Q001",
+    "question": "What is tokenization in large language models?",
+    "expected_answer": "Tokenization involves splitting text into smaller pieces known as tokens.",
+    "keywords": ["splitting", "text", "tokens"],
+    "source": "https://huggingface.co/docs/transformers/en/tokenizer_summary"
+  },
+  {
+    "id": "Q002",
+    "question": "What is a token?",
+    "expected_answer": "A token is a text unit that may represent a word, subword, character or punctuation.",
+    "keywords": ["unit", "text", "word", "subword"],
+    "source": "https://huggingface.co/docs/transformers/en/tokenizer_summary"
+  },
+  {
+    "id": "Q003",
+    "question": "What is Byte Pair Encoding?",
+    "expected_answer": "BPE creates subword units through repeated merges of frequent neighboring symbol pairs.",
+    "keywords": ["subword", "merges", "frequent", "pairs"],
+    "source": "https://huggingface.co/docs/transformers/en/tokenizer_summary"
+  },
+  {
+    "id": "Q004",
+    "question": "What is WordPiece tokenization?",
+    "expected_answer": "WordPiece constructs a subword vocabulary containing useful word pieces.",
+    "keywords": ["subword", "vocabulary", "word", "pieces"],
+    "source": "https://huggingface.co/docs/transformers/en/tokenizer_summary"
+  },
+  {
+    "id": "Q005",
+    "question": "What is SentencePiece?",
+    "expected_answer": "SentencePiece is a language-independent tokenization tool supporting BPE and Unigram training on raw text.",
+    "keywords": ["language-independent", "raw text", "BPE", "Unigram"],
+    "source": "https://github.com/google/sentencepiece"
+  },
+  {
+    "id": "Q006",
+    "question": "What is the difference between BPE and WordPiece?",
+    "expected_answer": "BPE and WordPiece are subword methods that differ in how they learn their vocabulary.",
+    "keywords": ["subword", "BPE", "WordPiece", "vocabulary"],
+    "source": "https://huggingface.co/docs/transformers/en/tokenizer_summary"
+  },
+  {
+    "id": "Q007",
+    "question": "Why can Telugu text produce different token counts from English text?",
+    "expected_answer": "Token counts vary with language representation, training data and the tokenizer vocabulary.",
+    "keywords": ["tokenizer", "vocabulary", "language", "token counts"],
+    "source": "https://huggingface.co/docs/transformers/en/tokenizer_summary"
+  },
+  {
+    "id": "Q008",
+    "question": "What is a token ratio?",
+    "expected_answer": "The token ratio equals the count of tokens divided by the count of words.",
+    "keywords": ["tokens", "words", "divided"],
+    "source": "https://huggingface.co/docs/transformers/en/tokenizer_summary"
+  },
+  {
+    "id": "Q009",
+    "question": "What are input tokens?",
+    "expected_answer": "Input tokens represent the prompt and additional context provided to the model.",
+    "keywords": ["input", "tokens", "prompt", "context"],
+    "source": "https://ai.google.dev/gemini-api/docs/tokens"
+  },
+  {
+    "id": "Q010",
+    "question": "What are output tokens?",
+    "expected_answer": "Output tokens are generated when the model produces its response.",
+    "keywords": ["output", "tokens", "generated", "response"],
+    "source": "https://ai.google.dev/gemini-api/docs/tokens"
+  },
+  {
+    "id": "Q011",
+    "question": "How is LLM API cost calculated?",
+    "expected_answer": "Multiply input tokens by the input rate and output tokens by the output rate, then sum the charges.",
+    "keywords": ["input tokens", "output tokens", "input rate", "output rate"],
+    "source": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  {
+    "id": "Q012",
+    "question": "What is a context window?",
+    "expected_answer": "A context window defines the maximum number of tokens a model can process within an interaction.",
+    "keywords": ["context", "maximum", "tokens", "process"],
+    "source": "https://huggingface.co/docs/transformers/en/model_doc/gpt2"
+  },
+  {
+    "id": "Q013",
+    "question": "What is a rate limit in an LLM API?",
+    "expected_answer": "A rate limit controls how many requests or tokens are permitted within a time interval such as one minute.",
+    "keywords": ["requests", "minute", "tokens", "limit"],
+    "source": "https://ai.google.dev/gemini-api/docs/rate-limits"
+  },
+  {
+    "id": "Q014",
+    "question": "Why is monitoring token usage important?",
+    "expected_answer": "Monitoring token usage supports cost estimation, budget management and detection of excessive consumption.",
+    "keywords": ["token usage", "costs", "budgets", "monitoring"],
+    "source": "https://ai.google.dev/gemini-api/docs/tokens"
+  },
+  {
+    "id": "Q015",
+    "question": "What is autoregressive generation?",
+    "expected_answer": "Autoregressive generation works by generating one token at each step using previously produced tokens as context.",
+    "keywords": ["one token", "previously", "context", "generating"],
+    "source": "https://huggingface.co/docs/transformers/en/generation_strategies"
+  },
+  {
+    "id": "Q016",
+    "question": "What is next-token prediction?",
+    "expected_answer": "It estimates the probability of candidate next tokens given the preceding sequence.",
+    "keywords": ["probability", "next tokens", "preceding sequence"],
+    "source": "https://huggingface.co/docs/transformers/en/generation_strategies"
+  },
+  {
+    "id": "Q017",
+    "question": "What is a probability distribution in language generation?",
+    "expected_answer": "It describes the probabilities of candidate next tokens, with all probabilities summing to one.",
+    "keywords": ["probabilities", "next tokens", "summing", "one"],
+    "source": "https://huggingface.co/docs/transformers/en/generation_strategies"
+  },
+  {
+    "id": "Q018",
+    "question": "What is greedy decoding?",
+    "expected_answer": "Greedy decoding chooses the highest probability next token at every step.",
+    "keywords": ["highest", "probability", "next token"],
+    "source": "https://huggingface.co/docs/transformers/en/generation_strategies"
+  },
+  {
+    "id": "Q019",
+    "question": "What is sampling in text generation?",
+    "expected_answer": "Sampling chooses a token randomly according to its probability distribution.",
+    "keywords": ["sampling", "probability", "distribution", "token"],
+    "source": "https://huggingface.co/docs/transformers/en/generation_strategies"
+  },
+  {
+    "id": "Q020",
+    "question": "What does temperature do during text generation?",
+    "expected_answer": "Temperature adjusts the probability distribution and controls randomness during token selection.",
+    "keywords": ["temperature", "probability", "distribution", "randomness"],
+    "source": "https://huggingface.co/docs/transformers/en/main_classes/text_generation"
+  },
+  {
+    "id": "Q021",
+    "question": "What is top-k sampling?",
+    "expected_answer": "Top-k sampling considers only the k candidate tokens having the highest probabilities.",
+    "keywords": ["top-k", "highest", "probabilities", "tokens"],
+    "source": "https://huggingface.co/docs/transformers/en/main_classes/text_generation"
+  },
+  {
+    "id": "Q022",
+    "question": "What is top-p sampling?",
+    "expected_answer": "Top-p sampling limits candidates to the smallest group whose cumulative probability reaches a chosen threshold.",
+    "keywords": ["top-p", "cumulative", "probability", "threshold"],
+    "source": "https://huggingface.co/docs/transformers/en/main_classes/text_generation"
+  },
+  {
+    "id": "Q023",
+    "question": "What is an embedding in a language model?",
+    "expected_answer": "An embedding expresses a token or input item as a numerical vector representation.",
+    "keywords": ["numerical", "vector", "representation", "token"],
+    "source": "https://huggingface.co/docs/transformers/en/embeddings"
+  },
+  {
+    "id": "Q024",
+    "question": "What is a token ID?",
+    "expected_answer": "A token ID is an integer that identifies a particular entry in the tokenizer vocabulary.",
+    "keywords": ["integer", "identifies", "token", "vocabulary"],
+    "source": "https://huggingface.co/docs/transformers/en/tokenizer_summary"
+  },
+  {
+    "id": "Q025",
+    "question": "What is the difference between a token ID and an embedding?",
+    "expected_answer": "A token ID serves as an integer identifier, whereas an embedding represents the token through a learned vector.",
+    "keywords": ["integer", "identifier", "embedding", "vector"],
+    "source": "https://huggingface.co/docs/transformers/en/embeddings"
+  },
+  {
+    "id": "Q026",
+    "question": "What is positional encoding?",
+    "expected_answer": "Positional encoding communicates the position and order of tokens within a sequence.",
+    "keywords": ["position", "order", "tokens", "sequence"],
+    "source": "https://arxiv.org/abs/1706.03762"
+  },
+  {
+    "id": "Q027",
+    "question": "Why does a Transformer need positional information?",
+    "expected_answer": "Positional information allows the model to recognize token order and distinguish different meanings.",
+    "keywords": ["positional", "token order", "different", "meanings"],
+    "source": "https://arxiv.org/abs/1706.03762"
+  },
+  {
+    "id": "Q028",
+    "question": "What are sinusoidal positional encodings?",
+    "expected_answer": "They encode token positions through sine and cosine waves with varying frequencies.",
+    "keywords": ["sine", "cosine", "frequencies", "positions"],
+    "source": "https://arxiv.org/abs/1706.03762"
+  },
+  {
+    "id": "Q029",
+    "question": "What are Rotary Positional Embeddings?",
+    "expected_answer": "RoPE represents positional information by rotating representations used in attention.",
+    "keywords": ["RoPE", "positional", "rotating", "attention"],
+    "source": "https://arxiv.org/abs/2104.09864"
+  },
+  {
+    "id": "Q030",
+    "question": "What is the role of the Transformer in an autoregressive language model?",
+    "expected_answer": "The Transformer uses attention and neural layers to process token representations for next-token prediction.",
+    "keywords": ["Transformer", "attention", "token", "prediction"],
+    "source": "https://arxiv.org/abs/1706.03762"
+  }
+]
