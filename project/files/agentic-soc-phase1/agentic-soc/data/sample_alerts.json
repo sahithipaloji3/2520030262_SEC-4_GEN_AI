@@ -1,0 +1,26 @@
+[
+  {
+    "alert_id": "A-0001",
+    "timestamp": "2026-01-10T10:15:32Z",
+    "source": "wazuh",
+    "rule_id": "5710",
+    "rule_description": "sshd: attempt to login using a non-existent user",
+    "severity": 5,
+    "agent": {"name": "test-vm-1", "ip": "192.168.56.101"},
+    "src_ip": "203.0.113.45",
+    "user": "admin",
+    "raw_log": "Jan 10 10:15:32 test-vm-1 sshd[1234]: Invalid user admin from 203.0.113.45 port 52211"
+  },
+  {
+    "alert_id": "A-0002",
+    "timestamp": "2026-01-10T10:16:10Z",
+    "source": "suricata",
+    "rule_id": "2210051",
+    "rule_description": "SURICATA STREAM Packet with broken ack",
+    "severity": 3,
+    "agent": {"name": "test-vm-2", "ip": "192.168.56.102"},
+    "src_ip": "198.51.100.7",
+    "user": null,
+    "raw_log": "suricata: stream anomaly from 198.51.100.7 to 192.168.56.102"
+  }
+]
