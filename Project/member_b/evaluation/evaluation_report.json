@@ -1,0 +1,44 @@
+{
+    "evaluated_at": "2026-12-26T08:12:57.098528+00:00",
+    "total_tests": 4,
+    "correct_predictions": 4,
+    "accuracy_percent": 100.0,
+    "false_positive_count": 0,
+    "benign_test_count": 2,
+    "false_positive_rate_percent": 0.0,
+    "average_end_to_end_time_seconds": 43.641,
+    "results": [
+        {
+            "test_name": "Benign activity",
+            "expected_risk": "LOW",
+            "actual_risk": "LOW",
+            "correct": true,
+            "detection_time_seconds": 68.163,
+            "workflow_paused": false
+        },
+        {
+            "test_name": "Phishing activity",
+            "expected_risk": "MEDIUM",
+            "actual_risk": "MEDIUM",
+            "correct": true,
+            "detection_time_seconds": 26.391,
+            "workflow_paused": true
+        },
+        {
+            "test_name": "Confirmed ransomware",
+            "expected_risk": "HIGH",
+            "actual_risk": "HIGH",
+            "correct": true,
+            "detection_time_seconds": 29.714,
+            "workflow_paused": false
+        },
+        {
+            "test_name": "Normal login",
+            "expected_risk": "LOW",
+            "actual_risk": "LOW",
+            "correct": true,
+            "detection_time_seconds": 50.297,
+            "workflow_paused": false
+        }
+    ]
+}
